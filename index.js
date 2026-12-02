@@ -40,7 +40,7 @@ app.post('/validar', function(req, res) {
   let comentarios = datos.comentarios;
 
   // Ajusta el nombre de tu tabla y columnas según tu base de datos de la academia
-  let registrar = "INSERT INTO contactos (nombres, direccion, correo, comentarios) VALUES (?, ?, ?, ?)";
+  let registrar = "INSERT INTO datos (nombres, direction, correo, comentarios) VALUES (?, ?, ?, ?)";
   
   conexion.query(registrar, [nombres, direccion, correo, comentarios], function(error) {
     if (error) {
